@@ -1,0 +1,12 @@
+{
+  "archive_schema": "dudelytics.public-derived.v1",
+  "capture_date_utc": "2026-12-01",
+  "captured_at_utc": "2026-12-01T16:27:07Z",
+  "source_url": "https://dudelytics.com/data/dpmi/fear-greed.php",
+  "data": {
+    "index_id": "DPMI-FG",
+    "score": 32.861224,
+    "source_timestamp": "2026-12-01T16:22:18Z",
+    "methodology_version": "DPMI-FG-0.3"
+  }
+}
