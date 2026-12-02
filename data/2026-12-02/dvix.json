@@ -1,0 +1,17 @@
+{
+  "archive_schema": "dudelytics.public-derived.v1",
+  "capture_date_utc": "2026-12-02",
+  "captured_at_utc": "2026-12-02T21:52:45Z",
+  "source_url": "https://dudelytics.com/data/dpmi/dvix.php",
+  "data": {
+    "index_id": "DVIX",
+    "score": 57.843439,
+    "source_timestamp": "2026-12-02T21:52:18Z",
+    "methodology_version": "DVIX-0.3",
+    "status": null,
+    "freshness": {
+      "fresh": null,
+      "reason": null
+    }
+  }
+}
