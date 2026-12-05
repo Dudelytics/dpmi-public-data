@@ -2,6 +2,8 @@ name: Daily public derived snapshot
 on:
   schedule:
     - cron: '30 0 * * *'
+    # Same-day fallback runs; existing complete dates are retained unchanged.
+    - cron: '17 6,12,18 * * *'
   workflow_dispatch:
 permissions:
   contents: write
