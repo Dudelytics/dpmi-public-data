@@ -25,7 +25,7 @@ Git commits provide externally inspectable evidence of publication and changes. 
 
 The `recoveries/YYYY-MM-DD/` directory is separate from complete daily captures in `data/`. It stores only a verified, previously observed public derived value retrieved later, preserving its original source timestamp and the actual later retrieval timestamp. A recovered individual observation is not a complete daily capture and is not a claim of publication on the original date.
 
-- 2026-12-03: the scheduled public capture was absent. The observed DPMI benchmark cutoff was independently retrieved on 2026-12-05 from the published benchmark history and is recorded in `recoveries/2026-12-03/benchmark-dpmi.json`. The other five daily datasets are not certified as a complete capture for that date.
+- 2026-12-03: the scheduled public capture was absent. The observed DPMI benchmark cutoff was independently retrieved on 2026-12-05 from the published benchmark history and is recorded in `recoveries/2026-12-03/benchmark-dpmi.json`. The main DPMI, DPMI-HQ, seven sectors and DVIX were also recovered from their published histories at the observed 2026-12-03T23:57:13Z point; their actual later retrieval time is retained. The historical DVIX freshness diagnosis was not available. Fear & Greed could not be independently recovered from the public endpoint, which returns the current reading only. The five recovered files remain separate from `data/`; there is no certified complete six-file capture for that date.
 
 ## Citation
 
