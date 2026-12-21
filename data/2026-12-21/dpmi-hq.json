@@ -1,0 +1,13 @@
+{
+  "archive_schema": "dudelytics.public-derived.v1",
+  "capture_date_utc": "2026-12-21",
+  "captured_at_utc": "2026-12-21T06:01:35Z",
+  "source_url": "https://dudelytics.com/data/dpmi-holder-quality/current.json",
+  "data": {
+    "index_id": "DPMI-HQ",
+    "value": 82.051373,
+    "source_timestamp": "2026-12-21T05:57:16Z",
+    "methodology_version": "DPMI-HQ-1.0",
+    "live_history_start": "2026-08-17T17:00:00Z"
+  }
+}
